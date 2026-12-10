@@ -39,6 +39,21 @@ entities:
         name: sensor
         type: integer
 
+  # Dry clothes mode (DRY button on the panel)
+  - entity: select
+    name: Dehumidify mode
+    icon: "mdi:tshirt-crew"
+    dps:
+      - id: 5
+        name: option
+        type: string
+        optional: true
+        mapping:
+          - dps_val: manual
+            value: Normal
+          - dps_val: dry
+            value: Dry clothes
+
   # Swing flap
   - entity: switch
     name: Swing
